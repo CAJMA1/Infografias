@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../assets/fonts/Montserrat-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+body{
+    font-family: 'Montserrat';
+}
+.Theme-Light{
+    background-color: #c7c6c6;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+.Theme-Dark{
+    background-color: #292929;
+    font-family: 'Montserrat';
+    color: #E0F7FB;
+}
+.Theme-Dark .icon{
+    box-shadow: -3px -2px 5px #494949, 4px 3px 5px #363636;
+    
+}
+.Theme-Dark .icon:hover{
+    box-shadow: -4px -2px 10px #494949, 4px 3px 10px #3b3b3b;
+    
+}
+.icon{
+    margin-top: -11px;
+    margin-bottom: 5px;
+    margin-left: 20px;
+    padding: 3px;
+    border-radius: 10px;
+    height: 25px;
+    width: 25px;
+    transition: all 300ms ease-in-out;
+    box-shadow: 5px 5px 10px rgba(65, 65, 65, 0.2), -5px -5px 10px rgba(245, 245, 245, 0.7)
+}
+.icon:hover{
+    height: 26px;
+    width: 26px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2), -5px -5px 10px rgba(248, 248, 248, 0.7)
+}
+nav{
+    height: 50px;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: repeat(12, 50px);
+    gap: 10px;
+    padding-top: 8px;
+    padding-left: 0px;
+}
+main{
+    margin-top: 50px;
+}
