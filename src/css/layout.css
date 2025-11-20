@@ -13,6 +13,5 @@ a:hover{
 }
 .Theme-Dark a:hover{
     transform: rotate(5deg);
-    
     text-shadow: 3px 2px 4px rgba(248, 248, 248, 0.7);
 }

@@ -10,12 +10,13 @@ body{
 }
 .Theme-Light{
     background-color: #c7c6c6;
-    transition: background-color 0.4s ease, color 0.4s ease;
+    transition: background-color 0.4s ease, color 0.5s ease;
 }
 .Theme-Dark{
     background-color: #292929;
     font-family: 'Montserrat';
     color: #E0F7FB;
+    transition: background-color 0.4s ease, color 0.5s ease;
 }
 .Theme-Dark .icon{
     box-shadow: -3px -2px 5px #494949, 4px 3px 5px #363636;
@@ -42,6 +43,7 @@ body{
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2), -5px -5px 10px rgba(248, 248, 248, 0.7)
 }
 nav{
+    border-bottom: 1px solid #7c7c7c;
     height: 50px;
     width: 100vw;
     display: grid;
@@ -49,6 +51,9 @@ nav{
     gap: 10px;
     padding-top: 8px;
     padding-left: 0px;
+}
+.Theme-Dark nav{
+    border-bottom: 1px solid #4e4e4e;
 }
 main{
     margin-top: 50px;
