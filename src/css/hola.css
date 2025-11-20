@@ -4,6 +4,10 @@
 }
 .banner{
     display: flex;
+    flex-direction: column;
     justify-content: center;
     text-align: center;
+}
+p{
+    font-size: 11gpx;
 }

@@ -2,9 +2,10 @@ import '../index.css'
 export function Infographics(){
     
     return(
-        <main className='banner'>
+        <section className='banner'>
           <h1>Empresa en desarrollo</h1>
+          <p>Somos una tienda de componentes de computadora</p>
           <p></p>
-        </main>
+        </section>
     )
 }
